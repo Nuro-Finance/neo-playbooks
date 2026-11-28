@@ -29,6 +29,10 @@ Get your app out of Stripe's test mode and taking real money this afternoon. No 
 
 Star and watch this repo to hear when new playbooks land.
 
+## Contributing
+
+Each playbook lives in its own repo, and that repo is where to open issues and pull requests. Have an idea for a new playbook? Open an issue here.
+
 ## Licence
 
 Each playbook is MIT unless its repo says otherwise. Built with Neo.
