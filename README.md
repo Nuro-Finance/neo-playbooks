@@ -25,7 +25,7 @@ A playable character in a good-looking 3D world in five minutes, then your agent
 
 Get your app out of Stripe's test mode and taking real money this afternoon. No company needed, the cheapest options picked for you, keys kept off the device with a small relay, and a test purchase first.
 
-### [Neo's code deslop](https://github.com/Nuro-Finance/code-deslop)
+### [Neo's code deslop](https://github.com/Nuro-Finance/neo-code-deslop)
 
 Strip the slop a coding session leaves, before review. Junk comments, debug leftovers and needless guards come out of the lines that session wrote and nowhere else, risky removals wait for your yes, and your checks have to match before and after.
 
